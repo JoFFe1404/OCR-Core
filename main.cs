@@ -1,6 +1,8 @@
 using System;
 class Program {
     static void Main() {
-        Console.WriteLine("Hello Git");
+        Console.Write("Введите ваше имя: ");
+        string name = Console.ReadLine();
+        Console.WriteLine("Hello " + name);
     }
 }
